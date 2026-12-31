@@ -1,0 +1,36 @@
+# Node dependencies & build output
+node_modules/
+**/node_modules/
+dist/
+dist-single/
+.vite/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets, environment & private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+credentials.json
+
+# Temporary rendering artifacts & logs
+*.tmp.mp4
+still_*.png
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

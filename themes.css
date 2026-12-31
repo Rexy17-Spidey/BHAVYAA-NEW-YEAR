@@ -1,0 +1,225 @@
+/* Centralized Botanical Theme System for New Year 2027, Bhavya
+   Default theme: Emerald Conservatory (data-theme="emerald") */
+
+:root,
+[data-theme="emerald"] {
+  --bg: #071B14;
+  --bg-2: #102C20;
+  --surface: rgba(16, 44, 32, 0.72);
+  --surface-hover: rgba(21, 92, 67, 0.34);
+  --surface-featured: linear-gradient(155deg, rgba(21, 92, 67, 0.48), rgba(16, 44, 32, 0.88));
+  --accent: #155C43;
+  --sage: #B8CDBA;
+  --ivory: #F7F3E8;
+  --crimson: #A83243;
+  --crimson-soft: rgba(168, 50, 67, 0.16);
+  --crimson-border: rgba(168, 50, 67, 0.42);
+  --gold: #D8BE8A;
+  --gold-soft: rgba(216, 190, 138, 0.14);
+  --gold-border: rgba(216, 190, 138, 0.34);
+  --ink: #F6F1E7;
+  --ink-2: #C4CCBF;
+  --border: rgba(184, 205, 186, 0.2);
+  --border-hover: rgba(216, 190, 138, 0.56);
+  --divider: rgba(216, 190, 138, 0.3);
+  --shadow-card: 0 14px 34px rgba(3, 12, 8, 0.46);
+  --shadow-hover: 0 22px 46px rgba(3, 12, 8, 0.6);
+  --cta-bg: #155C43;
+  --cta-bg-hover: #1B6E51;
+  --cta-ink: #F7F3E8;
+  --cta-border: rgba(216, 190, 138, 0.46);
+  --sheen: rgba(216, 190, 138, 0.1);
+  --bg-grad:
+    radial-gradient(ellipse at 18% 8%, rgba(21, 92, 67, 0.36), transparent 46%),
+    radial-gradient(ellipse at 85% 18%, rgba(216, 190, 138, 0.08), transparent 42%),
+    radial-gradient(ellipse at 50% 90%, rgba(168, 50, 67, 0.1), transparent 44%),
+    linear-gradient(180deg, #071B14 0%, #0A2219 52%, #071B14 100%);
+  --star-warm: rgba(216, 190, 138, 0.65);
+  --star-cool: rgba(247, 243, 232, 0.52);
+  --mote: rgba(216, 190, 138, 0.22);
+  --polaroid-bg: linear-gradient(170deg, #FAF6EC, #F0E8DA);
+  --polaroid-ink: #2B332C;
+  --polaroid-tape: rgba(216, 190, 138, 0.36);
+  --lb-bg: rgba(7, 22, 16, 0.9);
+  --lb-ink: #F7F3E8;
+  --lb-btn-bg: rgba(16, 44, 32, 0.72);
+  --lb-btn-ink: #F7F3E8;
+  --code-bg: rgba(5, 18, 13, 0.68);
+  --code-ink: #D8BE8A;
+  --badge-bg: rgba(184, 205, 186, 0.12);
+  --badge-ink: #D2E0D3;
+  --badge-border: rgba(184, 205, 186, 0.28);
+  --badge-photo-bg: rgba(216, 190, 138, 0.12);
+  --badge-photo-ink: #E8D5AC;
+  --badge-photo-border: rgba(216, 190, 138, 0.32);
+  --badge-rose-bg: rgba(168, 50, 67, 0.16);
+  --badge-rose-ink: #F2C8CE;
+  --badge-rose-border: rgba(168, 50, 67, 0.42);
+  --hero-name: #D8BE8A;
+}
+
+[data-theme="ivory"] {
+  --bg: #F8F4EA;
+  --bg-2: #EEE8DC;
+  --surface: rgba(255, 253, 248, 0.88);
+  --surface-hover: #FFFFFF;
+  --surface-featured: linear-gradient(155deg, #244735, #1D3A2B);
+  --accent: #244735;
+  --sage: #9BA98D;
+  --ivory: #F8F4EA;
+  --crimson: #B83243;
+  --crimson-soft: rgba(184, 50, 67, 0.09);
+  --crimson-border: rgba(184, 50, 67, 0.28);
+  --gold: #C7A56B;
+  --gold-soft: rgba(199, 165, 107, 0.14);
+  --gold-border: rgba(199, 165, 107, 0.42);
+  --ink: #292D27;
+  --ink-2: #575E52;
+  --border: rgba(36, 71, 53, 0.14);
+  --border-hover: rgba(110, 31, 43, 0.38);
+  --divider: rgba(199, 165, 107, 0.48);
+  --shadow-card: 0 8px 24px rgba(41, 45, 39, 0.06);
+  --shadow-hover: 0 18px 36px rgba(41, 45, 39, 0.12);
+  --cta-bg: #6E1F2B;
+  --cta-bg-hover: #581822;
+  --cta-ink: #F8F4EA;
+  --cta-border: rgba(199, 165, 107, 0.55);
+  --sheen: rgba(199, 165, 107, 0.12);
+  --bg-grad:
+    radial-gradient(ellipse at 12% 4%, rgba(155, 169, 141, 0.16), transparent 44%),
+    radial-gradient(ellipse at 90% 12%, rgba(199, 165, 107, 0.12), transparent 38%),
+    linear-gradient(180deg, #F8F4EA 0%, #F2ECDF 55%, #F8F4EA 100%);
+  --star-warm: rgba(199, 165, 107, 0.26);
+  --star-cool: rgba(155, 169, 141, 0.22);
+  --mote: rgba(199, 165, 107, 0.16);
+  --polaroid-bg: linear-gradient(170deg, #FFFDF9, #F2ECE0);
+  --polaroid-ink: #292D27;
+  --polaroid-tape: rgba(199, 165, 107, 0.34);
+  --lb-bg: rgba(31, 35, 29, 0.88);
+  --lb-ink: #F8F4EA;
+  --lb-btn-bg: rgba(248, 244, 234, 0.14);
+  --lb-btn-ink: #F8F4EA;
+  --code-bg: rgba(36, 71, 53, 0.08);
+  --code-ink: #244735;
+  --badge-bg: rgba(36, 71, 53, 0.08);
+  --badge-ink: #244735;
+  --badge-border: rgba(36, 71, 53, 0.2);
+  --badge-photo-bg: rgba(199, 165, 107, 0.14);
+  --badge-photo-ink: #6A4F22;
+  --badge-photo-border: rgba(199, 165, 107, 0.4);
+  --badge-rose-bg: rgba(184, 50, 67, 0.1);
+  --badge-rose-ink: #6E1F2B;
+  --badge-rose-border: rgba(110, 31, 43, 0.26);
+  --hero-name: #6E1F2B;
+}
+
+[data-theme="white"] {
+  --bg: #FAF9F4;
+  --bg-2: #F0EEE6;
+  --surface: rgba(255, 255, 253, 0.92);
+  --surface-hover: #FFFFFF;
+  --surface-featured: linear-gradient(155deg, #244A37, #1E3E2E);
+  --accent: #244A37;
+  --sage: #8FA38B;
+  --ivory: #FAF9F4;
+  --crimson: #B52E40;
+  --crimson-soft: rgba(181, 46, 64, 0.09);
+  --crimson-border: rgba(181, 46, 64, 0.26);
+  --gold: #D6C7A9;
+  --gold-soft: rgba(214, 199, 169, 0.2);
+  --gold-border: rgba(214, 199, 169, 0.65);
+  --ink: #30352E;
+  --ink-2: #5D645A;
+  --border: rgba(48, 53, 46, 0.12);
+  --border-hover: rgba(181, 46, 64, 0.34);
+  --divider: rgba(214, 199, 169, 0.72);
+  --shadow-card: 0 6px 22px rgba(48, 53, 46, 0.05);
+  --shadow-hover: 0 16px 34px rgba(48, 53, 46, 0.1);
+  --cta-bg: #244A37;
+  --cta-bg-hover: #1B392A;
+  --cta-ink: #FAF9F4;
+  --cta-border: rgba(214, 199, 169, 0.6);
+  --sheen: rgba(232, 185, 180, 0.18);
+  --bg-grad:
+    radial-gradient(ellipse at 16% 6%, rgba(232, 185, 180, 0.16), transparent 44%),
+    radial-gradient(ellipse at 86% 18%, rgba(214, 199, 169, 0.18), transparent 40%),
+    linear-gradient(180deg, #FAF9F4 0%, #F4F2EA 55%, #FAF9F4 100%);
+  --star-warm: rgba(232, 185, 180, 0.28);
+  --star-cool: rgba(143, 163, 139, 0.22);
+  --mote: rgba(232, 185, 180, 0.18);
+  --polaroid-bg: linear-gradient(170deg, #FFFFFF, #F4F1EA);
+  --polaroid-ink: #30352E;
+  --polaroid-tape: rgba(232, 185, 180, 0.44);
+  --lb-bg: rgba(34, 38, 33, 0.88);
+  --lb-ink: #FAF9F4;
+  --lb-btn-bg: rgba(250, 249, 244, 0.14);
+  --lb-btn-ink: #FAF9F4;
+  --code-bg: rgba(36, 74, 55, 0.07);
+  --code-ink: #244A37;
+  --badge-bg: rgba(36, 74, 55, 0.07);
+  --badge-ink: #244A37;
+  --badge-border: rgba(36, 74, 55, 0.18);
+  --badge-photo-bg: rgba(214, 199, 169, 0.24);
+  --badge-photo-ink: #5A4B30;
+  --badge-photo-border: rgba(214, 199, 169, 0.6);
+  --badge-rose-bg: rgba(232, 185, 180, 0.24);
+  --badge-rose-ink: #922332;
+  --badge-rose-border: rgba(181, 46, 64, 0.28);
+  --hero-name: #B52E40;
+}
+
+[data-theme="forest"] {
+  --bg: #10251B;
+  --bg-2: #1B3528;
+  --surface: rgba(27, 53, 40, 0.74);
+  --surface-hover: rgba(49, 84, 61, 0.46);
+  --surface-featured: linear-gradient(155deg, rgba(118, 38, 56, 0.5), rgba(27, 53, 40, 0.92));
+  --accent: #31543D;
+  --sage: #C4CEBE;
+  --ivory: #F2EBDD;
+  --crimson: #762638;
+  --crimson-soft: rgba(118, 38, 56, 0.28);
+  --crimson-border: rgba(224, 184, 179, 0.36);
+  --gold: #C7A66B;
+  --gold-soft: rgba(199, 166, 107, 0.15);
+  --gold-border: rgba(199, 166, 107, 0.36);
+  --ink: #F5EFE4;
+  --ink-2: #CBD0C5;
+  --border: rgba(224, 184, 179, 0.2);
+  --border-hover: rgba(224, 184, 179, 0.48);
+  --divider: rgba(224, 184, 179, 0.28);
+  --shadow-card: 0 14px 32px rgba(6, 16, 11, 0.44);
+  --shadow-hover: 0 22px 44px rgba(6, 16, 11, 0.58);
+  --cta-bg: #762638;
+  --cta-bg-hover: #8C2E43;
+  --cta-ink: #F5EFE4;
+  --cta-border: rgba(224, 184, 179, 0.44);
+  --sheen: rgba(224, 184, 179, 0.11);
+  --bg-grad:
+    radial-gradient(ellipse at 16% 10%, rgba(49, 84, 61, 0.36), transparent 46%),
+    radial-gradient(ellipse at 86% 14%, rgba(118, 38, 56, 0.22), transparent 42%),
+    radial-gradient(ellipse at 50% 90%, rgba(199, 166, 107, 0.08), transparent 42%),
+    linear-gradient(180deg, #10251B 0%, #152D22 52%, #10251B 100%);
+  --star-warm: rgba(224, 184, 179, 0.56);
+  --star-cool: rgba(242, 235, 221, 0.46);
+  --mote: rgba(224, 184, 179, 0.2);
+  --polaroid-bg: linear-gradient(170deg, #F6F0E4, #EAE0CE);
+  --polaroid-ink: #2B2F28;
+  --polaroid-tape: rgba(224, 184, 179, 0.38);
+  --lb-bg: rgba(11, 24, 18, 0.9);
+  --lb-ink: #F5EFE4;
+  --lb-btn-bg: rgba(27, 53, 40, 0.78);
+  --lb-btn-ink: #F5EFE4;
+  --code-bg: rgba(10, 24, 18, 0.65);
+  --code-ink: #E0B8B3;
+  --badge-bg: rgba(196, 206, 190, 0.12);
+  --badge-ink: #DCE3D7;
+  --badge-border: rgba(196, 206, 190, 0.28);
+  --badge-photo-bg: rgba(199, 166, 107, 0.14);
+  --badge-photo-ink: #E4CA99;
+  --badge-photo-border: rgba(199, 166, 107, 0.34);
+  --badge-rose-bg: rgba(224, 184, 179, 0.16);
+  --badge-rose-ink: #F0CFCB;
+  --badge-rose-border: rgba(224, 184, 179, 0.36);
+  --hero-name: #E0B8B3;
+}
