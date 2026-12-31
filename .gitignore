@@ -34,3 +34,9 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Locally assembled GitHub Pages output
+_site/
+
+# Locally assembled GitHub Pages output
+_site/

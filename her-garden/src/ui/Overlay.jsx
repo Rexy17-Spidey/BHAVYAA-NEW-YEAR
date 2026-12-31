@@ -11,9 +11,11 @@ export default function Overlay() {
   const { started, scrolled, focus, letterOpen, sound, set } = useValley()
   const toggleSound = () => { setAmbience(!sound); set({ sound: !sound }) }
   const toggleFull = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.())
-  const hubHref = new URLSearchParams(window.location.search).has('preview')
-    ? 'http://127.0.0.1:5173/?preview=themes'
-    : 'http://127.0.0.1:5173/'
+  const hubHref = import.meta.env.DEV
+    ? new URLSearchParams(window.location.search).has('preview')
+      ? 'http://127.0.0.1:5173/?preview=themes'
+      : 'http://127.0.0.1:5173/'
+    : '../'
 
   return (
     <div className={`ui ${letterOpen ? 'dimmed' : ''}`}>
